@@ -3,7 +3,7 @@
 App mobile (React Native + Expo + TypeScript) progettata per velocizzare la compilazione della bozza del referto arbitrale su **Sinfonia4You**:
 
 1. **Carica i 4 documenti della gara** (foto dalla fotocamera, immagini dalla galleria o PDF):
-   - **Mod. 2** (Rapporto di Gara — allegato su Sinfonia4You)
+   - **Mod.** (Rapporto di Gara — allegato su Sinfonia4You)
    - **Distinta Società Ospitante (Casa)** (allegato su Sinfonia4You)
    - **Distinta Società Ospitata (Fuori)** (allegato su Sinfonia4You)
    - **Taccuino Arbitrale** (usato solo per l'estrazione dati; **non** viene allegato)
