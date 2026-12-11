@@ -8,7 +8,7 @@ App mobile (React Native + Expo + TypeScript) progettata per velocizzare la comp
    - **Distinta Società Ospitata (Fuori)** (allegato su Sinfonia4You)
    - **Taccuino Arbitrale** (usato solo per l'estrazione dati; **non** viene allegato)
 2. **Compressione automatica** delle foto sotto `1 MB` (limite di Sinfonia4You).
-3. **Estrazione AI con Gemini API** (`gemini-3.8-flash` con fallback automatici): estrae gara, durate/recuperi, reti (inclusi rigori `R`), sanzioni disciplinari (con separazione 1°T / 2°T tramite riga orizzontale), sostituzioni e **solo** i calciatori/dirigenti coinvolti (con `CAP.` / `VICE-CAP.` e documenti).
+3. **Estrazione AI con Gemini API** (`gemini-3.8-flash` con fallback automatici): estrae gara, durate/recuperi, reti (inclusi rigori `R`), sanzioni disciplinari e sostituzioni .
 4. **Revisione guidata** prima dell'invio, con campo obbligatorio per la descrizione di eventuali **espulsioni**.
 5. **Compilazione automatica su Sinfonia4You** nella WebView interna: compila le schede, carica i 3 allegati e salva la **bozza** con **`Salva Tutto`**. **Non clicca mai** `Invia al G.S.` — il controllo finale e l'invio restano sempre all'arbitro.
 
