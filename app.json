@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Referto S4Y",
+    "slug": "referto-s4y",
+    "owner": "gio1414",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.personale.refertos4y",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Serve per fotografare Mod. 2, distinte e taccuino arbitrale.",
+        "NSPhotoLibraryUsageDescription": "Serve per selezionare le foto di distinte, Mod. 2 e taccuino.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Serve per selezionare le foto dei documenti di gara.",
+          "cameraPermission": "Serve per fotografare i documenti di gara."
+        }
+      ],
+      "expo-document-picker",
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1a4d9edd-5770-4e01-9e18-79651b953919"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/1a4d9edd-5770-4e01-9e18-79651b953919"
+    }
+  }
+}
